@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1080" height="858" viewBox="0 0 1080 858" role="img" aria-labelledby="title description">
+  <title id="title">Quiet Interval logo concepts</title>
+  <desc id="description">An editorial wordmark, an abstract mark with a gap between two strokes, and a QI monogram, each shown on light and dark grounds with small icon previews.</desc>
+  <defs>
+    <symbol id="letter-q" viewBox="0 0 32 32">
+      <text x="15" y="24" text-anchor="middle" font-family="Baskerville, Georgia, serif" font-size="27" fill="currentColor">Q</text>
+    </symbol>
+    <symbol id="open-interval" viewBox="0 0 32 32">
+      <path d="M4 10v6h8m8 0h8v6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="qi-monogram" viewBox="0 0 32 32">
+      <circle cx="12.1" cy="14.4" r="8.7" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <path d="m13.6 16.8 7.9 7.9m6.9-19v18.7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="wordmark">
+      <text y="0" font-family="Baskerville, Georgia, serif" font-size="56" letter-spacing="-0.9" fill="currentColor">Quiet<tspan dx="9"> Interval</tspan></text>
+    </g>
+    <g id="interval-lockup">
+      <use xlink:href="#open-interval" x="-4" y="-42" width="50" height="50"/>
+      <text x="55" y="0" font-family="Helvetica Neue, Arial, sans-serif" font-size="41" font-weight="400" letter-spacing="-1.2" fill="currentColor">Quiet Interval</text>
+    </g>
+    <g id="monogram-lockup">
+      <use xlink:href="#qi-monogram" x="-4" y="-44" width="52" height="52"/>
+      <text x="62" y="-1" font-family="Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="0.8" fill="currentColor">Quiet Interval</text>
+    </g>
+  </defs>
+
+  <rect width="1080" height="858" fill="#F1EFE9"/>
+  <g fill="#232521" font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="60" y="71" font-size="45" letter-spacing="-1.6">Quiet Interval</text>
+    <text x="1020" y="66" text-anchor="end" font-size="15" letter-spacing="1.2" fill="#575950">Logo exploration</text>
+    <path d="M60 106h960" stroke="#B9B9AF"/>
+
+    <g transform="translate(0 123)">
+      <text x="60" y="25" font-size="20" font-weight="500">01  The Wordmark</text>
+      <text x="1020" y="25" text-anchor="end" font-size="14" fill="#575950">Editorial wordmark</text>
+      <rect x="60" y="46" width="960" height="136" fill="#FCFBF8"/>
+      <rect x="630" y="46" width="390" height="136" fill="#242722"/>
+      <use xlink:href="#wordmark" transform="translate(112 131)" color="#20221E"/>
+      <use xlink:href="#wordmark" transform="translate(674 131)" color="#F8F6EF"/>
+      <use xlink:href="#letter-q" x="60" y="185" width="32" height="32" color="#20221E"/>
+      <use xlink:href="#letter-q" x="103" y="193" width="16" height="16" color="#20221E"/>
+      <text x="135" y="206" font-size="13" fill="#575950">32 and 16 px</text>
+    </g>
+
+    <g transform="translate(0 358)">
+      <path d="M60 -16h960" stroke="#C9C9BF"/>
+      <text x="60" y="25" font-size="20" font-weight="500">02  The Open Interval</text>
+      <text x="1020" y="25" text-anchor="end" font-size="14" fill="#575950">Abstract symbol</text>
+      <rect x="60" y="46" width="960" height="136" fill="#FCFBF8"/>
+      <rect x="630" y="46" width="390" height="136" fill="#242722"/>
+      <use xlink:href="#interval-lockup" transform="translate(112 128)" color="#20221E"/>
+      <use xlink:href="#interval-lockup" transform="translate(674 128)" color="#F8F6EF"/>
+      <use xlink:href="#open-interval" x="60" y="185" width="32" height="32" color="#20221E"/>
+      <use xlink:href="#open-interval" x="103" y="193" width="16" height="16" color="#20221E"/>
+      <text x="135" y="206" font-size="13" fill="#575950">32 and 16 px</text>
+    </g>
+
+    <g transform="translate(0 593)">
+      <path d="M60 -16h960" stroke="#C9C9BF"/>
+      <text x="60" y="25" font-size="20" font-weight="500">03  The QI Monogram</text>
+      <text x="1020" y="25" text-anchor="end" font-size="14" fill="#575950">Lettermark</text>
+      <rect x="60" y="46" width="960" height="136" fill="#FCFBF8"/>
+      <rect x="630" y="46" width="390" height="136" fill="#242722"/>
+      <use xlink:href="#monogram-lockup" transform="translate(112 126)" color="#20221E"/>
+      <use xlink:href="#monogram-lockup" transform="translate(674 126)" color="#F8F6EF"/>
+      <use xlink:href="#qi-monogram" x="60" y="185" width="32" height="32" color="#20221E"/>
+      <use xlink:href="#qi-monogram" x="103" y="193" width="16" height="16" color="#20221E"/>
+      <text x="135" y="206" font-size="13" fill="#575950">32 and 16 px</text>
+    </g>
+  </g>
+</svg>

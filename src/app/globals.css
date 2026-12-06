@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --background: #142b2d;
+  --paper: #f0e6d0;
+  --paper-edge: #bca987;
+  --popover: #f6edda;
+  --foreground: #2e2a21;
+  --popover-foreground: var(--foreground);
+  --muted-foreground: #5b5141;
+  --field: #f7eedb;
+  --primary: #203e31;
+  --primary-foreground: #fcf3df;
+  --primary-hover: #305541;
+  --primary-pressed: #172f25;
+  --border: #c9b89a;
+  --input: #907958;
+  --ring: #355e49;
+  --track: #daccaf;
+  --track-fill: #526e58;
+  --destructive: #9b3025;
+  --radius: 0.625rem;
+  --paper-radius: 1.5rem;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-ui: var(--font-geist-sans), system-ui, sans-serif;
+  --sky: linear-gradient(#7297ac, #b9d0d1 42%, #507270);
+  --wallpaper-shade: #102323;
+  --dialog-shade: #101e20;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --font-sans: var(--font-ui);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  overflow-x: clip;
 }
 
 body {
+  isolation: isolate;
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--primary-foreground);
+  font-family: var(--font-ui);
 }

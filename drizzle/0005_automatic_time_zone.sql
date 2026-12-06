@@ -1,0 +1,1 @@
+ALTER TABLE "quiet_interval"."focus_stats_settings" ADD COLUMN "automatic_time_zone" boolean DEFAULT true NOT NULL;

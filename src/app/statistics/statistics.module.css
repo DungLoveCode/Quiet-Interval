@@ -1,0 +1,285 @@
+section.panel {
+  inline-size: min(100%, 43rem);
+  gap: 1.5rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ranges {
+  display: flex;
+  flex-wrap: wrap;
+  max-inline-size: 100%;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--track);
+}
+
+.ranges button,
+.zone select,
+.notice button {
+  min-block-size: 2.75rem;
+  border-radius: calc(var(--radius) - 0.125rem);
+  font-size: 0.875rem;
+}
+
+.ranges button,
+.notice button {
+  padding-inline: 0.75rem;
+  cursor: pointer;
+}
+
+.ranges button[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.zone {
+  display: grid;
+  gap: 0.25rem;
+  max-inline-size: 100%;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+}
+
+.zone select {
+  inline-size: min(48vw, 12.75rem);
+  padding-inline: 0.5rem;
+  border: 1px solid var(--input);
+  color: var(--foreground);
+  background: var(--field);
+}
+
+.toolbar :focus-visible,
+.notice button:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.totals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  border-block: 1px solid var(--border);
+  padding-block: 1rem;
+}
+
+.totals dt,
+.chart li,
+.notice {
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+
+.totals dd {
+  margin-block-start: 0.25rem;
+  overflow-wrap: anywhere;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 5vw, 2.375rem);
+  line-height: 1.1;
+}
+
+.chartSection,
+.breakdown {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.chartSection h2,
+.breakdown h2 {
+  font-weight: 600;
+}
+
+.chart {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: clamp(0.25rem, 2vw, 1rem);
+}
+
+.chart li {
+  display: grid;
+  grid-template-rows: auto 4.5rem auto;
+  justify-items: center;
+  align-items: end;
+  gap: 0.25rem;
+  text-align: center;
+}
+
+.barValue {
+  display: grid;
+  align-items: end;
+  min-block-size: 2em;
+  font-size: 0.75rem;
+  line-height: 1.1;
+}
+
+.barTrack {
+  display: grid;
+  align-items: end;
+  block-size: 100%;
+  inline-size: min(100%, 2.75rem);
+  border-block-end: 1px solid var(--input);
+  background: var(--track);
+  border-radius: 0.25rem 0.25rem 0 0;
+}
+
+.bar {
+  border-radius: 0.25rem 0.25rem 0 0;
+  background: var(--track-fill);
+}
+
+.breakdown [data-activity="study"] {
+  --activity-fill: var(--track-fill);
+}
+
+.breakdown [data-activity="work"] {
+  --activity-fill: #9b5e3e;
+}
+
+.activityTrack,
+.categoryTrack {
+  overflow: hidden;
+  border-radius: 100vw;
+  background: var(--track);
+}
+
+.activityTrack {
+  block-size: 0.875rem;
+}
+
+.activityFill {
+  display: flex;
+  block-size: 100%;
+  transform-origin: left center;
+}
+
+.activitySegment,
+.activityDot,
+.categoryFill {
+  background: var(--activity-fill);
+}
+
+.activityLegend {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.activityLegend dt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.activityDot {
+  flex: none;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+}
+
+.activityLegend dd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  margin-block-start: 0.125rem;
+  margin-inline-start: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.activityShare {
+  color: var(--muted-foreground);
+}
+
+.activityGroups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  margin-block-start: 0.25rem;
+  padding-block-start: 0.875rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.activity h3 {
+  color: var(--primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.activity dl {
+  display: grid;
+  gap: 0.625rem;
+  margin-block-start: 0.5rem;
+}
+
+.categoryRow {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.5rem;
+  padding-block-end: 0.6rem;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+}
+
+.categoryRow dt {
+  overflow-wrap: anywhere;
+}
+
+.categoryRow dd {
+  align-self: start;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.categoryTrack {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 0;
+  display: block;
+  block-size: 0.3375rem;
+}
+
+.categoryFill {
+  display: block;
+  block-size: 100%;
+  border-radius: inherit;
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .activityFill,
+  .categoryFill {
+    animation: reveal-activity 380ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .activitySegment {
+    transition: flex-basis 360ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .categoryFill {
+    transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@keyframes reveal-activity {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.notice button {
+  padding-inline-start: 0;
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
