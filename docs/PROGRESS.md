@@ -1,6 +1,10 @@
 # Project progress
 
-## Current stage
+## V1 complete
+
+The owner verified the live Vercel app and local setup and signed off on Quiet Interval v1. Local development uses a single `.env` pointed at Neon production.
+
+## V1 milestones
 
 Foundation inspection and initial documentation completed on 2026-12-06. The owner approved the name **Quiet Interval** and the refined **Open Interval** logo. See the [brand reference](BRAND.md) for the approved mark and outlined wordmark. Audience emphasis and detailed positioning are open.
 
@@ -12,7 +16,7 @@ The owner accepted the [stopwatch](features/stopwatch.md) and the final session-
 
 The owner approved the [backend plan](features/backend.md). The foundation includes the server-only Drizzle client, separate connection configuration, and a reviewed schema migration. The first and repeat migration runs passed locally and on the Neon development branch. Both development endpoints confirmed the schema and one migration journal entry.
 
-The owner approved app-hosted Better Auth. Google sign-in passed in the local app against Neon development and production. Development work uses a separate local database configuration.
+The owner approved app-hosted Better Auth. Google sign-in passed in the local app against Neon development and production.
 
 The owner approved the [updated password flow](features/backend.md#account-policy). Email signup signs users in immediately without email verification and requires matching Password and Confirm password fields. Neon development checks covered successful signup and rejection of missing or mismatched confirmation. Browser checks covered Show/Hide on sign-in, both signup fields, and password reset, including keyboard operation and the 320 px signup layout. All 28 app tests passed.
 

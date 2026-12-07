@@ -1,6 +1,6 @@
 # Development roadmap
 
-Stages are provisional. Review and approve each stage before implementation. See [product requirements](PRODUCT.md) for scope and [progress](PROGRESS.md) for the current handoff.
+Quiet Interval v1 is complete and accepted by the owner. See the [product requirements](PRODUCT.md) and [v1 progress log](PROGRESS.md).
 
 | Stage | Deliverable and review |
 | --- | --- |
@@ -12,4 +12,4 @@ Stages are provisional. Review and approve each stage before implementation. See
 | 6. Backend and authentication | [Approved](features/backend.md#account-policy). Email signup signs users in immediately without verification and requires password confirmation. Sign-in, signup, and password reset include Show/Hide controls. The updated signup passed on Neon development. Google sign-in passed against both Neon branches. |
 | 7. Focus statistics | [Approved](features/backend.md#focus-statistics). Today, Last 7 days, and All time load on Vercel against Neon production. Aggregate writes and retries were verified on Neon development. |
 | 8. Wallpaper picker | Approved. The picker includes the five supplied images, Summer Window, and Plain. Lily Pond is the default, and the selected wallpaper is restored on reload. |
-| 9. Release verification | The owner deployed on Vercel and confirmed live Statistics after the Neon production migrations. The artwork permissions check and remaining hosted checks are pending. Brevo is deferred. |
+| 9. Release verification | The owner deployed on Vercel, confirmed the live site and local setup work, and signed off on v1. Brevo is deferred. Artwork permissions remain unverified. |
