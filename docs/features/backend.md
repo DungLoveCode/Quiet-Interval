@@ -1,6 +1,6 @@
 # Backend and authentication plan
 
-The database foundation and app-hosted Better Auth are in place. Focus statistics and the conversion from individual session records are verified on Neon development.
+The database foundation and app-hosted Better Auth are in place. The conversion from individual session records was verified on Neon development. On Neon production, migrations `0002` through `0005` are applied, and the owner confirmed the live Statistics dashboard works on Vercel.
 
 ## Recommendation
 
@@ -44,7 +44,7 @@ Use **Neon PostgreSQL, Drizzle ORM and Drizzle Kit, and Better Auth hosted insid
 ## Foundation handoff
 
 - The first migration creates the `quiet_interval` application schema. Authentication and focus-history tables belong to their approved implementation slices.
-- Use [the environment template](../../.env.example) for local configuration. Put the pooled URL for the runtime role and the direct URL for the migration role in `.env.local`, which Git ignores. Confirm both URLs target the same intended development branch. Give the runtime role schema usage and grant only the permissions required by each feature. Keep schema creation and migration history under the migration role.
+- Use [the environment template](../../.env.example) for local configuration. Put the pooled URL for the runtime role and the direct URL for the migration role in `.env`, which Git ignores. Confirm both URLs target the same intended development branch. Give the runtime role schema usage and grant only the permissions required by each feature. Keep schema creation and migration history under the migration role.
 - `bun run db:generate` generates migration files locally. Review the SQL and run `bun run db:check` before applying it. Run `bun run db:migrate` only with the intended branch's direct URL. Production migration remains a separate approved operation.
 - The initial migration was applied and rerun on the Neon development branch. Both connections verified the application schema and a single journal entry over TLS. Development currently uses the owner role for both URLs. A separate limited runtime role is still required before production use.
 

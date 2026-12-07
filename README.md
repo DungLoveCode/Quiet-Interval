@@ -11,14 +11,14 @@ Guest timers stay on the device. Neon stores signed-in focus totals and short-li
 
 ## Run locally
 
-Install Node.js 24 and Bun 1.4.4, then run:
+Install Node.js 24 and Bun 1.4.4. Copy [.env.example](.env.example) to `.env` on a fresh checkout, then run:
 
 ```sh
 bun install --frozen-lockfile
-bun run dev --hostname 127.0.0.1 --port 3036
+bun run dev
 ```
 
-Open [Quiet Interval locally](http://127.0.0.1:3036). The guest workspace runs without a database. For sign-in and statistics, copy [.env.example](.env.example) to `.env.local` on a fresh checkout and fill in the settings below using a Neon development branch. Generate a new secret with `openssl rand -hex 32`.
+Open [Quiet Interval locally](http://127.0.0.1:3036). The guest workspace runs without a database. For sign-in and statistics, fill in the settings below using a Neon development branch. Generate a new secret with `openssl rand -hex 32`.
 
 | Variable | Purpose |
 | --- | --- |

@@ -20,7 +20,7 @@ The owner approved the [statistics dashboard](features/backend.md#focus-statisti
 
 The owner approved the wallpaper picker, Lily Pond as the default, and the home navigation from the logo and account pages. The picker remembers the wallpaper on reload.
 
-The [release README](../README.md#publish-on-netlify) is ready for the owner-managed Netlify deployment. Lint, all 28 app tests, the Drizzle migration check, and the production build passed. A browser check of the local production build covered guest countdown recovery, skipping the optional break, and wallpaper persistence. A read-only check found auth tables on Neon production. The focus statistics tables and automatic time-zone setting still need the production migrations. Live email through Brevo is deferred.
+The [release README](../README.md#publish-on-netlify) covers the original Netlify handoff. The owner deployed Quiet Interval on Vercel. Lint, all 28 app tests, the Drizzle migration check, and the production build passed. A browser check of the local production build covered guest countdown recovery, skipping the optional break, and wallpaper persistence. A signed-in browser check on Vercel confirmed that Today, Last 7 days, and All time load after the Neon production migrations. The owner confirmed Statistics works on the live site. Live email through Brevo is deferred.
 
 ## Starter baseline
 
